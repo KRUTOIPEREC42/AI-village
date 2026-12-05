@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "aivillage:block/village_center" }
+  }
+}
